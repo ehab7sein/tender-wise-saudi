@@ -1,0 +1,47 @@
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  border: none;
+  border-radius: 1.25rem;
+}
+
+#answers .answer-btn {
+  text-align: left;
+  padding: 1rem 1.25rem;
+  border-radius: 0.85rem;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+}
+
+#answers .answer-btn:hover {
+  transform: translateY(-2px);
+  border-color: rgba(13, 110, 253, 0.4);
+}
+
+#answers .answer-btn.correct {
+  background-color: #d1e7dd;
+  border-color: #0f5132;
+  color: #0f5132;
+}
+
+#answers .answer-btn.incorrect {
+  background-color: #f8d7da;
+  border-color: #842029;
+  color: #842029;
+}
+
+.timer {
+  font-size: 1rem;
+  padding: 0.5rem 0.85rem;
+}
+
+.progress {
+  height: 0.85rem;
+  border-radius: 999px;
+}
+
+.progress-bar {
+  border-radius: 999px;
+}

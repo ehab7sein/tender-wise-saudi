@@ -1,27 +1,72 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>تندرماتش - منصة مطابقة المناقصات الحكومية بالذكاء الاصطناعي</title>
-    <meta name="description" content="منصة ذكية تجمع المناقصات الحكومية السعودية وتطابقها تلقائياً مع نشاط شركتك باستخدام الذكاء الاصطناعي" />
-    <meta name="author" content="TenderMatch" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C# Quiz App</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-light">
+  <main class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card shadow-sm">
+          <div class="card-body p-4">
+            <header class="mb-4 text-center">
+              <span class="badge text-bg-primary mb-3">C# Fundamentals</span>
+              <h1 class="fw-bold">C# Quiz Challenge</h1>
+              <p class="text-secondary mb-0">
+                Test your knowledge of C# syntax, .NET basics, and best practices.
+              </p>
+            </header>
 
-    <meta property="og:title" content="تندرماتش - منصة مطابقة المناقصات الحكومية" />
-    <meta property="og:description" content="منصة ذكية تجمع المناقصات الحكومية السعودية وتطابقها تلقائياً مع نشاط شركتك" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+            <section id="start-screen" class="text-center">
+              <div class="d-flex flex-column gap-3 align-items-center">
+                <p class="lead mb-0">15 questions • 1 minute total • instant feedback</p>
+                <button class="btn btn-primary btn-lg" id="start-btn">Start Quiz</button>
+              </div>
+            </section>
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@lovable_dev" />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-  </head>
+            <section id="quiz-screen" class="d-none">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div>
+                  <p class="mb-1 text-secondary">Question <span id="question-number">1</span>/15</p>
+                  <h2 class="h5 fw-semibold" id="question-text"></h2>
+                </div>
+                <div class="text-end">
+                  <p class="mb-1 text-secondary">Time Left</p>
+                  <div class="timer badge text-bg-dark" id="timer">60s</div>
+                </div>
+              </div>
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+              <div id="answers" class="row g-3"></div>
+
+              <div class="mt-4 d-flex justify-content-between align-items-center">
+                <p class="text-secondary mb-0" id="feedback">Choose an answer to continue.</p>
+                <button class="btn btn-outline-primary" id="next-btn" disabled>Next</button>
+              </div>
+            </section>
+
+            <section id="result-screen" class="d-none text-center">
+              <h2 class="fw-bold">Great job!</h2>
+              <p class="lead">You scored <span id="final-score"></span> out of 15.</p>
+              <div class="progress mb-3" role="progressbar" aria-label="Score" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-bar" id="score-bar"></div>
+              </div>
+              <p class="text-secondary" id="score-message"></p>
+              <button class="btn btn-primary" id="restart-btn">Retake Quiz</button>
+            </section>
+          </div>
+        </div>
+        <p class="text-center text-secondary mt-3 small">Built with HTML, CSS, Bootstrap, and JavaScript.</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
 </html>
